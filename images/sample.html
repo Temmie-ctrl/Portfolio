@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Grid background — CSS</title>
+<style>
+  :root{
+    --bg: #f6f6f7;            /* page background color */
+    --line: rgba(0,0,0,0.06); /* line color + opacity */
+    --grid-size: 48px;       /* distance between lines */
+  }
+
+  html,body { height:100%; margin:0; }
+  body {
+    background-color: var(--bg);
+    /* vertical lines then horizontal lines */
+    background-image:
+      linear-gradient(to right, var(--line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+    /* spacing between lines */
+    background-size: var(--grid-size) var(--grid-size);
+    /* optional: keep grid fixed on viewport
+       background-attachment: fixed; */
+  }
+
+  /* content goes above the background */
+  .wrap { position: relative; z-index: 1; padding: 48px; font-family: system-ui, sans-serif; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Example</h1>
+    <p>Vertical + horizontal lines background (pure CSS).</p>
+  </div>
+</body>
+</html>

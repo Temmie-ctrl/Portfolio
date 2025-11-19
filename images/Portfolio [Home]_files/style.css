@@ -1,0 +1,785 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+:root{
+    /*DESIGN SYSTEM VARIABLES*/
+    /* Color Palette */
+    --bgColor: #f0f2f5;
+    --primaryColor: #4e2a84;
+    --onPrimaryColor: #ffffff;
+    --darkPrimaryColor: #010e15;
+    --secondaryColor: #7b2a84;
+    --onSecondaryColor: #e9e9e9;
+    --darkSecondaryColor: #140016;
+    --bodyTextColor: #575757;
+    --headingTextColor: #111111;
+    --primaryButtonColor: #7B2A84;
+    --onPrimaryButtonColor: #ededed;
+    --secondaryButtonColor: #33842A;
+    --onSecondaryButtonColor: #e0e0e0;
+    --borderColor: #8e8e8e;
+    --neutralColor: #ffffff;
+    --darkNeutralColor: #000000;
+    --surfaceColor: #f6f0ed;
+
+    /* Typography */
+    --textColor: #1e1e1e;
+    --fontFamily: "Nunito", sans-serif;
+    --secondaryFontFamily: "Lora", serif;
+    --fontSize-small: .875rem;
+    --fontSize-medium: 1rem;
+    --fontSize-large: 1.25rem;
+    --fontSize-xl: 1.5rem;
+    --fontSize-xxl: 2rem;
+    --fontSize-xxl: 4rem;
+    --fontSize-heading-small: 1.25rem;
+    --fontSize-heading-medium: 1.5rem;
+    --fontSize-heading-large: 2.125rem;
+    --fontSize-heading-xlarge:3rem;
+    --fontSize-xheading: 5rem;
+    --fontSize-xxheading: 6rem;
+    --lineHeight-medium: 1.5rem;
+    --lineHeight-big: 2rem;
+    --lineHeight-large: 2.5rem;
+    --lineHeight-xlarge: 2.75rem;
+    --lineHeight-xxlarge: 3rem;
+    --letterSpacing-small: -1px;
+    --letterSpacing-medium: -0.85px;
+    --letterSpacing-normal: -0.5px;
+    --letterSpacing-large: -0.25px;
+    --letterSpacing-xl: 0px;
+    --fontweight-thin: 100;
+    --fontWeight-extraLight: 200;
+    --fontWeight-light: 300;
+    --fontWeight-regular: 400;
+    --fontWeight-medium: 500;
+    --fontWeight-semiBold: 600;
+    --fontWeight-bold: 700;
+    --fontWeight-extraBold: 800;
+    --fontWeight-black: 900;
+
+    /* Spacing */
+    --space1: 0.25rem;
+    --space2: 0.5rem;
+    --space3: 1rem;
+    --space4: 1.5rem;
+    --space5: 2rem;
+    --space6: 4rem;
+    --space7: 6rem;
+    --space8: 8rem;
+    --space9: 10rem;
+    --space10: 12rem;
+    --space11: 14rem;
+    --space12: 16rem;
+    --space13: 18rem;
+    --space14: 20rem;
+    --space15: 24rem;
+    --space16: 30rem;
+    --space17: 36rem;
+    --space18: 28rem;
+
+    /* Radius */
+    --borderRadius-small: 0.25rem;
+    --borderRadius-medium: 0.5rem;
+    --borderRadius-large: 1rem;
+    --borderRadius-full: 9999px;
+
+    --letterSpacing-header-small: 0.15px;
+    --letterSpacing-heading-medium: 0;
+    --letterSpacing-heading-large: 0.25px;
+    --letterSpacinge-heading-xlarge: 0;
+    --letterSpacing-xheading: -0.5px;
+    --letterSpacing-xxheading: -1.5px;
+    --letterSpacing-fontSize: 0.25px;
+    --letterSpacing-fontSize-large: 0.5px;
+
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    letter-spacing: -0.75px;
+}
+
+.main-container{
+    width: 100%;
+    height: auto;
+    background-color: var(--bgColor);
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+}
+
+.hero-section{
+    width: 100%;
+    height: 100vh;
+    background-color: var(--bgColor);
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+
+.nav-links{
+    width: 100%;
+    height: 8vh;
+    background-color: var(--primaryColor);
+    color: var(--onPrimaryColor);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 var(--space14);
+}
+
+.links{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    column-gap: var(--space4);
+    align-items: center;
+}
+
+.nav-links a{
+    background-color: transparent;
+    border: none;
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-xl);
+    letter-spacing: var(--letterSpacing-fontSize);
+    padding: var(--space2) var(--space3);
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--neutralColor);
+    white-space: nowrap;
+}
+
+.links a:link{
+    background-color: transparent;
+    border: none;
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-large);
+    letter-spacing: var(--letterSpacing-fontSize);
+    padding: var(--space2) var(--space3);
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--neutralColor);
+}
+
+.links a:visited{
+    background-color: transparent;
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-large);
+    letter-spacing: var(--letterSpacing-fontSize);
+    color: var(--neutralColor);
+    padding: var(--space2) var(--space3);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.links a:hover{
+    background-color: transparent;
+    border: none;
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-large);
+    letter-spacing: var(--letterSpacing-fontSize);
+    color: #a9a9a9;
+    padding: var(--space2) var(--space3);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.links a:active{
+    background-color: transparent;
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-large);
+    letter-spacing: var(--letterSpacing-fontSize);
+    color: #ffffff;
+    padding: var(--space2) var(--space3);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.links button{
+    width: fit-content;
+    height: auto;
+    padding: var(--space3) var(--space5);
+    border: none;
+    background-color: var(--onPrimaryButtonColor);
+    color: var(--primaryButtonColor);
+    border-radius: var(--borderRadius-full);
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-large);
+    letter-spacing: var(--letterSpacing-fontSize);
+    white-space: nowrap;
+}
+
+.bottom{
+    width: 100%;
+    height: 92vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    row-gap: var(--space4);
+    padding: var(--space9) var(--space14);
+    position:relative;
+    background-color: #f6f6f7;
+}
+
+/* The grid overlay */
+.bottom::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* top:0; right:0; bottom:0; left:0 */
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.08) 1px, transparent 1px);
+  background-size: 84px 84px; /* spacing between lines */
+  pointer-events: none; /* allows clicking through */
+  z-index: 0; /* behind the content */
+}
+
+/* Keep your text and image above the grid */
+.bottom > * {
+  position: relative;
+  z-index: 1;
+}
+
+.about-bottom{
+    width: 100%;
+    height: 92vh;
+    background-color: #e8e8e8;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    row-gap: 3rem;
+    padding: 5rem 7rem;
+    position: relative;
+    background-color: #f6f6f7;
+}
+
+/* The grid overlay */
+.about-bottom::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* top:0; right:0; bottom:0; left:0 */
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.08) 1px, transparent 1px);
+  background-size: 84px 84px; /* spacing between lines */
+  pointer-events: none; /* allows clicking through */
+  z-index: 0; /* behind the content */
+}
+
+/* Keep your text and image above the grid */
+.about-bottom > * {
+  position: relative;
+  z-index: 1;
+}
+
+.bottom-top{
+    width: 65%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    column-gap: 4rem;
+}
+
+.left{
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    row-gap: 0.5rem;
+}
+
+.left h1{
+    font-size: 3rem;
+    font-weight: 600;
+    background: -webkit-linear-gradient(45deg, #a798bc, #390164);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.left h3{
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #000000;
+}
+
+.left p{
+    font-size: 1rem;
+    font-weight: 300;
+    color: #000000;
+    line-height: 1.5rem;
+}
+
+.left a{
+    background-color: transparent;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    text-decoration: underline;
+    color: #0000ff;
+}
+
+.right{
+    width: 50%;
+    height: auto;
+}
+
+.right img{
+    width: 100%;
+    height: 100%;
+    border-radius: 3rem;
+}
+
+.bottom-down{
+    width: 20%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bottom-down a{
+    width: fit-content;
+    height: auto;
+    font-size: 1rem;
+    font-weight: 400;
+    color: blue;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.bottom-down img{
+    width: 150px;
+    height: 100%;
+}
+
+.linkedin, .github, .project{
+    width: 100%;
+    height: auto;
+    padding: 0rem 0.5rem;
+    border-right: #000000 1px solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.behance{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.portfolio-image{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+
+.portfolio-image img{
+    width: 540px;
+    height: 540px;
+    border-radius: 360rem;
+}
+
+.portfolio-text-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: var(--space15);
+}
+
+.portfolio-text{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space2);
+}
+
+.portfolio-text button{
+    font-size: var(--fontSize-medium);
+    letter-spacing: var(--letterSpacing-fontSize);
+    padding: var(--space3) var(--space5);
+    background-color: transparent;
+    color: var(--secondaryButtonColor);
+    border: solid 1px var(--secondaryButtonColor);
+    border-radius: var(--borderRadius-large);
+
+}
+
+.about p{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-xl);
+    letter-spacing: var(--letterSpacing-fontSize-large);
+    font-weight: var(--fontWeight-regular);
+    line-height: var(--lineHeight-large);
+}
+
+.ux_engineer{
+    display: flex;
+    flex-direction: row;
+    column-gap: var(--space3);
+    justify-content: start;
+    align-items: start;
+}
+
+.ux{
+    font-size: var(--fontSize-xxheading);
+    font-family: var(--secondaryFontFamily);
+    letter-spacing: var(--letterSpacing-xxheading);
+    color: #ffffff;
+    -webkit-text-stroke: 2px #000000;
+}
+
+.design_code i{
+    font-size: 4rem;
+    color: #000000;
+}
+
+.engineer{
+    font-size: var(--fontSize-xxheading);
+    font-family: var(--secondaryFontFamily);
+    letter-spacing: var(--letterSpacing-xxheading);
+    color: #000000;
+}
+
+.byline{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+}
+
+.byline p{
+    font-size: var(--fontSize-xl);
+    letter-spacing: var(--letterSpacing-fontSize);
+    font-weight: 300;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.byline i{
+    color: blue;
+    font-size: 2rem;
+}
+
+.hire-me-container{
+    width: fit-content;
+    height: auto;
+    padding: var(--space3);
+    border: solid 1px var(--darkNeutralColor);
+    border-radius: var(--borderRadius-full);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: var(--space2);
+}
+
+.primary-btn{
+    width: fit-content;
+    height: auto;
+    padding: var(--space3) var(--space5);
+    border: none;
+    background-color: var(--primaryButtonColor);
+    color: var(--onPrimaryButtonColor);
+    border-radius: var(--borderRadius-full);
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-large);
+    letter-spacing: var(--letterSpacing-fontSize);
+    cursor: pointer;
+}
+
+.secondary-btn{
+    width: fit-content;
+    height: auto;
+    padding: var(--space3) var(--space5);
+    border: none;
+    background-color: transparent;
+    color: var(--darkSecondaryColor);
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-large);
+    letter-spacing: var(--letterSpacing-fontSize);
+    cursor: pointer;
+}
+
+.about-section{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space9) var(--space14);
+    column-gap: var(--space10);
+}
+
+.left-about-section{
+    width: 30%;
+    height: auto;
+}
+
+.right-about-section{
+    width: 70%;
+    height: auto;
+}
+
+.top-right{
+    width: 100%;
+    height: auto;
+    padding-bottom: var(--space4);
+    border-bottom: solid 0.5px var(--borderColor);
+}
+
+.about{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    row-gap: var(--space4);
+}
+
+.about img{
+    width: 540px;
+    height: 540px;
+    border-radius: 360rem;
+}
+
+.about-text{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    row-gap: 0;
+}
+
+.about-text h1, .top-right h1, .my-experience-left h2, .years-experience h4, .company-name h2, .projects-left-container h2{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-heading-large);
+    font-weight: var(--fontWeight-bold);
+    letter-spacing: var(--letterSpacing-header-small);
+    white-space: nowrap;
+}
+
+.years-experience h3{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-heading-large);
+    font-weight: var(--fontWeight-bold);
+    letter-spacing: var(--letterSpacing-header-small);
+    background: -webkit-linear-gradient(45deg, #f6a73f, var(--primaryColor));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-text p, .top-right p, .experience-text p, .my-experience-left p, .my-experience-right p, .projects-left-container p{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-extraLight);
+    letter-spacing: var(--letterSpacing-large);
+}
+
+.about a{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-medium);
+    letter-spacing: var(--letterSpacing-large);
+    text-decoration: none;
+}
+
+.right-about{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space5);
+}
+
+.bottom-right{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space5);
+}
+
+.experience{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space2);
+}
+
+.years-experience{
+    width: fit-content;
+    height: start;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space2);
+    white-space: nowrap;
+}
+
+.experience-text{
+    width: fit-content;
+    height: auto;
+}
+
+.my-experience-container{
+    width: 100%;
+    height: 100vh;
+    padding: var(--space9) var(--space14);
+    background-image: linear-gradient(45deg, #f8debb, #f6a73f);
+}
+
+.my-experience{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    column-gap: var(--space8);
+}
+
+.my-experience-left, .projects-left-container{
+    width: 30%;
+    height: auto;
+}
+
+.my-experience-right-container, .projects-right-container{
+    width: 70%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space6);
+}
+
+.my-experience-right{
+    width: 100%;
+    height: auto;
+    padding-bottom: var(--space4);
+    border-bottom: solid 0.5px var(--borderColor);
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space2);
+}
+
+.company-name{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.projects-container{
+    width: 100%;
+    height: 100vh;
+    padding: var(--space9) var(--space14);
+    display: flex;
+    flex-direction:row;
+    justify-content: start;
+    align-items: start;
+    column-gap: var(--space8);
+}
+
+.projects-right-top, .projects-right-bottom{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    column-gap: var(--space2);
+}
+
+.projects-right{
+    width: 30%;
+    height: auto;
+    padding-bottom: var(--space4);
+    border-bottom: solid 0.5px var(--borderColor);
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space4);
+}
+
+.projects-right img{
+    width: 300px;
+    height: 300px;
+}
+
+.projects-right-description{
+    width: fit-content;
+    height: auto;
+}
+
+.project-type{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space2);
+}
+
+.project-type h4{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-bold);
+    letter-spacing: var(--letterSpacing-header-small);
+    white-space: nowrap;
+}
+
+.project-type p{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-extraLight);
+    letter-spacing: var(--letterSpacing-header-small);
+}
